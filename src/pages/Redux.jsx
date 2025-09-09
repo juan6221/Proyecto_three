@@ -64,7 +64,7 @@ const Redux = () => {
         </p>
 
         <img 
-          src="https://redux.js.org/img/redux-logo-landscape.png" 
+          src="https://media.licdn.com/dms/image/v2/C4D12AQHArcpl561pIA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1642384765203?e=2147483647&v=beta&t=BdRRWvQ96vJ2WXxmFmvE6yD2xzSHRvPO5mqYIQN2g8Q" 
           alt="Redux" 
           className="concept-img" 
           style={{ marginBottom: '1rem', width: 400 }} 

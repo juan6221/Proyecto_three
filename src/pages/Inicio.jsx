@@ -12,7 +12,7 @@ const Inicio = () => (
     </p>
 
     <img 
-      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSoW3g9hjXIasgon-kpzz-lD9z4SsalyPbZA&s" 
+      src="https://mvpcluster.com/wp-content/uploads/2018/06/R1-300x250.png" 
       alt="React Logo" 
       className="concept-img" 
       style={{width: 200, marginBottom: '1rem'}} 

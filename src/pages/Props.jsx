@@ -18,7 +18,7 @@ const Props = () => {
       <strong>no se pueden modificar</strong> desde allí, solo se pueden leer.
     </p>
 
-      <img src="https://www.chucksacademy.com/api/proxy/uploads/parent_child_dde59e9a0a.png" alt="Ejemplo de Props" className="concept-img" />
+      <img src="https://kinsta.com/wp-content/uploads/2022/09/React-UI-component.jpg" alt="Ejemplo de Props" className="concept-img" />
 
       <h2>Características principales</h2>
     <ul style={{ listStylePosition: 'inside' }}>

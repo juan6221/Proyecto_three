@@ -57,7 +57,7 @@ const Hooks = () => {
         </p>
 
         <img 
-          src="https://filisantillan.com/content/images/2020/12/useState@2x.png" 
+          src="https://adictosaltrabajo.com/wp-content/uploads/2020/01/Captura-de-pantalla-2020-01-22-a-las-11.54.51-1024x659.png" 
           alt="Hooks" 
           className="concept-img" 
           style={{width: 600, marginBottom: '1rem'}} 

@@ -32,7 +32,7 @@ const VirtualDOM = () => {
       </p>
 
       <img 
-        src="https://media.licdn.com/dms/image/v2/D4E12AQEzGVX4cAycog/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1695436136205?e=2147483647&v=beta&t=fPgT8JwwH4RIxGRo53WJiPxpr9mBYmjjekG5MCqKpVM" 
+        src="https://nattia.com/wp-content/uploads/2023/06/Virtual-DOM-en-REACT-2-930x400.png" 
         alt="Virtual DOM" 
         className="concept-img" 
         style={{width: 700, marginBottom: '1rem'}} 

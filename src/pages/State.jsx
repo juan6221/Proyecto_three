@@ -14,7 +14,7 @@ const State = () => {
       </p>
 
       <img 
-        src="https://es.react.dev/_next/image?url=%2Fimages%2Fdocs%2Fdiagrams%2Fpreserving_state_diff_same_pt1.dark.png&w=1920&q=75" 
+        src="https://es.react.dev/_next/image?url=%2Fimages%2Fdocs%2Fdiagrams%2Fpreserving_state_add_component.dark.png&w=1080&q=75" 
         alt="Ejemplo de State" 
         className="concept-img" 
         style={{width: 800, marginBottom: '1rem'}} 

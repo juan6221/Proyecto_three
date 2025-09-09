@@ -60,8 +60,7 @@ const CicloDeVida = () => {
       </p>
 
       <img 
-        src="https://storage.googleapis.com/medium-feed.appspot.com/images%2F9353691196%2F1d24a63913379-Ciclo-de-vida-do-React-metodos-e-ganchos-em-detalhes.png" 
-        alt="Ciclo de Vida" 
+        src="https://www.devmedia.com.br/arquivos/Artigos/43555/fig1.png"
         className="concept-img" 
         style={{width: 800, marginBottom: '1rem'}} 
       />
